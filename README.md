@@ -4,7 +4,7 @@ A fully local browser-based **core training application**, built with HTML, CSS,
 
 ## Repository edition
 
-This public repository contains the playable browser distribution with all 130 runtime images split into 20 local asset packs. The modular ES source and the 22 engine/campaign tests are available in `source/`. The [optional Go scaffold lab](labs/README.md) is available. The [original design asset catalog](academy-assets/ASSET_CATALOG.md) and its complete generated asset kit are included. The original standalone and unpacked bonus artwork are not published as separate downloads. No license has been selected.
+This public repository contains the playable browser distribution with all 130 runtime images split into 20 local asset packs. The modular ES source and the 22 engine/campaign tests are available in `source/`. The [optional Go scaffold lab](labs/README.md) is available. The [original design asset catalog](academy-assets/ASSET_CATALOG.md) and its complete generated asset kit are included. The [original self-contained HTML](https://itumor.github.io/kubernetes-operator-academy/standalone.html) and the [ten supplemental WebP images](academy-assets/bonus/) are included. The supplemental images are owner-confirmed ChatGPT-generated artwork. No license has been selected.
 
 ## Live demo
 
@@ -16,7 +16,7 @@ This public repository contains the playable browser distribution with all 130 r
 - **Easiest:** download and extract this repository, then open `index.html` in Chrome. All game resources are local.
 - Alternatively run `python3 -m http.server 8080` and open `http://localhost:8080`.
 - Run `cd source && npm test` for 22 deterministic Node.js tests. All 22 passed locally on the public repository edition. A separate workflow runs the Node tests and builds the standalone artifact on GitHub Actions.
-- `python3 build.py` creates a standalone HTML file and extracts the runtime images from the packs.
+- `python3 build.py` regenerates a standalone HTML file from the runtime packs and extracts the images. It overwrites `standalone.html` in the working directory; use a disposable checkout if you need to preserve the original file.
 - The deployed Pages build passed a Chrome smoke test: apply five desired replicas, reconcile until five are ready, and open the campaign map. Safari and local-file persistence remain unverified.
 
 ## Training flow
