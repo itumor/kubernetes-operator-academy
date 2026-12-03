@@ -4,7 +4,7 @@ A fully local browser-based **core training application**, built with HTML, CSS,
 
 ## Repository edition
 
-This public repository contains the playable browser distribution with all 130 runtime images split into 20 local asset packs. The modular ES source and the 22 engine/campaign tests are available in `source/`. The [optional Go scaffold lab](labs/README.md) is available. The additional asset formats and original standalone are not included in this repository edition. No license has been selected.
+This public repository contains the playable browser distribution with all 130 runtime images split into 20 local asset packs. The modular ES source and the 22 engine/campaign tests are available in `source/`. The [optional Go scaffold lab](labs/README.md) is available. The [original design asset catalog](academy-assets/ASSET_CATALOG.md) and its complete generated asset kit are included. The original standalone and unpacked bonus artwork are not published as separate downloads. No license has been selected.
 
 ## Live demo
 

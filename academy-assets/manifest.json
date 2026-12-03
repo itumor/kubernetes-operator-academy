@@ -1,0 +1,346 @@
+{
+  "name": "Kubernetes Operator Academy visual assets",
+  "version": "1.0",
+  "palette": {
+    "blue": "#60a5fa",
+    "cyan": "#22d3ee",
+    "purple": "#a78bfa",
+    "green": "#4ade80",
+    "amber": "#fbbf24",
+    "red": "#fb7185",
+    "gray": "#94a3b8",
+    "white": "#e5edf9"
+  },
+  "assets": [
+    {
+      "id": "01-reconciliation-loop",
+      "category": "diagrams",
+      "files": [
+        "diagrams/01-reconciliation-loop.svg",
+        "diagrams/01-reconciliation-loop.png"
+      ],
+      "dimensions": "1600 \u00d7 900",
+      "description": "Control-loop flow from spec to observation, comparison and action.",
+      "usage": "Animate the connectors; keep desired and observed values in HTML overlays."
+    },
+    {
+      "id": "02-operator-architecture",
+      "category": "diagrams",
+      "files": [
+        "diagrams/02-operator-architecture.svg",
+        "diagrams/02-operator-architecture.png"
+      ],
+      "dimensions": "1600 \u00d7 900",
+      "description": "Operator, API server, storage and native workload controllers.",
+      "usage": "Use as an architectural overview; arrows simplify API-mediated interactions."
+    },
+    {
+      "id": "03-crd-versus-cr",
+      "category": "diagrams",
+      "files": [
+        "diagrams/03-crd-versus-cr.svg",
+        "diagrams/03-crd-versus-cr.png"
+      ],
+      "dimensions": "1600 \u00d7 900",
+      "description": "Distinguishes API definition from resource instances.",
+      "usage": "Use editable YAML beside the diagram."
+    },
+    {
+      "id": "04-controller-internals",
+      "category": "diagrams",
+      "files": [
+        "diagrams/04-controller-internals.svg",
+        "diagrams/04-controller-internals.png"
+      ],
+      "dimensions": "1600 \u00d7 900",
+      "description": "Simplified informer, cache, event handler, queue and reconciler architecture.",
+      "usage": "Step through each stage with a moving marker; model cache lag."
+    },
+    {
+      "id": "05-drift-self-healing",
+      "category": "diagrams",
+      "files": [
+        "diagrams/05-drift-self-healing.svg",
+        "diagrams/05-drift-self-healing.png"
+      ],
+      "dimensions": "1600 \u00d7 900",
+      "description": "A deleted Pod is restored by the native workload controller.",
+      "usage": "Use live pod sprites and a separate Deployment-deletion challenge."
+    },
+    {
+      "id": "06-finalizer-lifecycle",
+      "category": "diagrams",
+      "files": [
+        "diagrams/06-finalizer-lifecycle.svg",
+        "diagrams/06-finalizer-lifecycle.png"
+      ],
+      "dimensions": "1600 \u00d7 900",
+      "description": "Deletion timestamp, cleanup, finalizer removal and final deletion.",
+      "usage": "Animate retry branch; keep failure status visible."
+    },
+    {
+      "id": "07-ownership-garbage-collection",
+      "category": "diagrams",
+      "files": [
+        "diagrams/07-ownership-garbage-collection.svg",
+        "diagrams/07-ownership-garbage-collection.png"
+      ],
+      "dimensions": "1600 \u00d7 900",
+      "description": "Kubernetes owner hierarchy, not an external-resource ownership model.",
+      "usage": "Toggle owner deletion and propagation policies."
+    },
+    {
+      "id": "08-workqueue-retries",
+      "category": "diagrams",
+      "files": [
+        "diagrams/08-workqueue-retries.svg",
+        "diagrams/08-workqueue-retries.png"
+      ],
+      "dimensions": "1600 \u00d7 900",
+      "description": "Queue success and failure branches with retry backoff.",
+      "usage": "Animate a countdown, queue depth and retry counter."
+    },
+    {
+      "id": "09-spec-status-conditions",
+      "category": "diagrams",
+      "files": [
+        "diagrams/09-spec-status-conditions.svg",
+        "diagrams/09-spec-status-conditions.png"
+      ],
+      "dimensions": "1600 \u00d7 900",
+      "description": "Custom Resource spec, status and conditions.",
+      "usage": "Let the learner inspect stale observedGeneration and condition transitions."
+    },
+    {
+      "id": "10-admission-webhooks",
+      "category": "diagrams",
+      "files": [
+        "diagrams/10-admission-webhooks.svg",
+        "diagrams/10-admission-webhooks.png"
+      ],
+      "dimensions": "1600 \u00d7 900",
+      "description": "Conceptual admission request path with rejection and persistence.",
+      "usage": "Inject invalid YAML or a rejected admission response."
+    },
+    {
+      "id": "11-kubernetes-hq",
+      "category": "environments",
+      "files": [
+        "environments/11-kubernetes-hq.webp"
+      ],
+      "dimensions": "1920 \u00d7 1080",
+      "description": "Kubernetes command headquarters",
+      "usage": "Main menu, overview and campaign hub. Cropped and upscaled from generated composite; add contrast overlay for text."
+    },
+    {
+      "id": "12-operator-development-lab",
+      "category": "environments",
+      "files": [
+        "environments/12-operator-development-lab.webp"
+      ],
+      "dimensions": "1920 \u00d7 1080",
+      "description": "Operator development lab",
+      "usage": "Coding and API design missions. Cropped and upscaled from generated composite; add contrast overlay for text."
+    },
+    {
+      "id": "13-virtual-kubernetes-cluster",
+      "category": "environments",
+      "files": [
+        "environments/13-virtual-kubernetes-cluster.webp"
+      ],
+      "dimensions": "1920 \u00d7 1080",
+      "description": "Virtual cluster",
+      "usage": "Interactive resource simulator backdrop. Cropped and upscaled from generated composite; add contrast overlay for text."
+    },
+    {
+      "id": "14-incident-command-center",
+      "category": "environments",
+      "files": [
+        "environments/14-incident-command-center.webp"
+      ],
+      "dimensions": "1920 \u00d7 1080",
+      "description": "Incident command center",
+      "usage": "Troubleshooting and failure missions. Cropped and upscaled from generated composite; add contrast overlay for text."
+    },
+    {
+      "id": "15-cloud-infrastructure-zone",
+      "category": "environments",
+      "files": [
+        "environments/15-cloud-infrastructure-zone.webp"
+      ],
+      "dimensions": "1920 \u00d7 1080",
+      "description": "Cloud infrastructure zone",
+      "usage": "Simulated external infrastructure missions. Cropped and upscaled from generated composite; add contrast overlay for text."
+    },
+    {
+      "id": "16-architecture-workshop",
+      "category": "environments",
+      "files": [
+        "environments/16-architecture-workshop.webp"
+      ],
+      "dimensions": "1920 \u00d7 1080",
+      "description": "Architecture workshop",
+      "usage": "Technology selection and design challenges. Cropped and upscaled from generated composite; add contrast overlay for text."
+    },
+    {
+      "id": "17-kubernetes-resource-sprites",
+      "category": "sprites",
+      "files": [
+        "sprites/17-kubernetes-resource-sprites.svg",
+        "sprites/17-kubernetes-resource-sprites.png",
+        "sprites/17-kubernetes-resource-sprites.json"
+      ],
+      "dimensions": "1024 \u00d7 512",
+      "description": "Eight transparent Kubernetes resource sprites.",
+      "usage": "Use frame metadata for CSS background positions or use individual files. Individual 512 \u00d7 512 SVG/PNG frames are also in sprites/individual/."
+    },
+    {
+      "id": "18-operator-robot",
+      "category": "sprites",
+      "files": [
+        "sprites/18-operator-robot.svg",
+        "sprites/18-operator-robot.png"
+      ],
+      "dimensions": "512 \u00d7 512",
+      "description": "Friendly robotic Operator companion.",
+      "usage": "Place next to hints and lesson feedback."
+    },
+    {
+      "id": "19-api-server",
+      "category": "sprites",
+      "files": [
+        "sprites/19-api-server.svg",
+        "sprites/19-api-server.png"
+      ],
+      "dimensions": "512 \u00d7 512",
+      "description": "API server asset.",
+      "usage": "Place at the center of the simulation graph."
+    },
+    {
+      "id": "20-controller-component-sprites",
+      "category": "sprites",
+      "files": [
+        "sprites/20-controller-component-sprites.svg",
+        "sprites/20-controller-component-sprites.png",
+        "sprites/20-controller-component-sprites.json"
+      ],
+      "dimensions": "1024 \u00d7 512",
+      "description": "Controller internals sprites.",
+      "usage": "Animate event flow using SVG or DOM overlays. Individual 512 \u00d7 512 SVG/PNG frames are also in sprites/individual/."
+    },
+    {
+      "id": "21-cloud-resource-sprites",
+      "category": "sprites",
+      "files": [
+        "sprites/21-cloud-resource-sprites.svg",
+        "sprites/21-cloud-resource-sprites.png",
+        "sprites/21-cloud-resource-sprites.json"
+      ],
+      "dimensions": "1024 \u00d7 512",
+      "description": "Generic cloud infrastructure resource sprites, not official AWS icons.",
+      "usage": "Use in simulated cloud-resource missions. Individual 512 \u00d7 512 SVG/PNG frames are also in sprites/individual/."
+    },
+    {
+      "id": "22-resource-health-states",
+      "category": "sprites",
+      "files": [
+        "sprites/22-resource-health-states.svg",
+        "sprites/22-resource-health-states.png",
+        "sprites/22-resource-health-states.json"
+      ],
+      "dimensions": "1024 \u00d7 256",
+      "description": "Four health state icons.",
+      "usage": "Pair icons with text labels and ARIA descriptions; do not rely on color alone. Individual 512 \u00d7 512 SVG/PNG frames are also in sprites/individual/."
+    },
+    {
+      "id": "23-achievement-badges",
+      "category": "sprites",
+      "files": [
+        "sprites/23-achievement-badges.svg",
+        "sprites/23-achievement-badges.png",
+        "sprites/23-achievement-badges.json"
+      ],
+      "dimensions": "1024 \u00d7 512",
+      "description": "Seven achievement badges, 256 \u00d7 256 cells.",
+      "usage": "Unlock based on actual learning performance. Individual 512 \u00d7 512 SVG/PNG frames are also in sprites/individual/."
+    },
+    {
+      "id": "24-academy-map",
+      "category": "diagrams",
+      "files": [
+        "diagrams/24-academy-map.svg",
+        "diagrams/24-academy-map.png",
+        "diagrams/24-academy-map.json"
+      ],
+      "dimensions": "1600 \u00d7 900",
+      "description": "Twelve-zone learning campaign map.",
+      "usage": "Overlay clickable buttons and dynamic mastery states; use positions from the JSON file."
+    },
+    {
+      "id": "25-kubebuilder",
+      "category": "badges",
+      "files": [
+        "badges/25-kubebuilder.svg",
+        "badges/25-kubebuilder.png"
+      ],
+      "dimensions": "512 \u00d7 512",
+      "description": "Original Kubebuilder technology badge (not official logo).",
+      "usage": "Use in framework selection; link to official project documentation."
+    },
+    {
+      "id": "26-operator-sdk",
+      "category": "badges",
+      "files": [
+        "badges/26-operator-sdk.svg",
+        "badges/26-operator-sdk.png"
+      ],
+      "dimensions": "512 \u00d7 512",
+      "description": "Original Operator SDK technology badge (not official logo).",
+      "usage": "Use in framework selection; link to official project documentation."
+    },
+    {
+      "id": "27-go",
+      "category": "badges",
+      "files": [
+        "badges/27-go.svg",
+        "badges/27-go.png"
+      ],
+      "dimensions": "512 \u00d7 512",
+      "description": "Original Go technology badge (not official logo).",
+      "usage": "Use in framework selection; link to official project documentation."
+    },
+    {
+      "id": "28-crossplane",
+      "category": "badges",
+      "files": [
+        "badges/28-crossplane.svg",
+        "badges/28-crossplane.png"
+      ],
+      "dimensions": "512 \u00d7 512",
+      "description": "Original Crossplane technology badge (not official logo).",
+      "usage": "Use in framework selection; link to official project documentation."
+    },
+    {
+      "id": "29-kopf",
+      "category": "badges",
+      "files": [
+        "badges/29-kopf.svg",
+        "badges/29-kopf.png"
+      ],
+      "dimensions": "512 \u00d7 512",
+      "description": "Original Python / KOPF technology badge (not official logo).",
+      "usage": "Use in framework selection; link to official project documentation."
+    },
+    {
+      "id": "30-kube-rs",
+      "category": "badges",
+      "files": [
+        "badges/30-kube-rs.svg",
+        "badges/30-kube-rs.png"
+      ],
+      "dimensions": "512 \u00d7 512",
+      "description": "Original Rust / kube-rs technology badge (not official logo).",
+      "usage": "Use in framework selection; link to official project documentation."
+    }
+  ]
+}
