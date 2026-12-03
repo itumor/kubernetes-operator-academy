@@ -1,0 +1,7 @@
+apiVersion: platform.academy.example/v1alpha1
+kind: WebApp
+metadata:
+  name: demo
+spec:
+  replicas: 3
+  image: nginx:1.28-alpine

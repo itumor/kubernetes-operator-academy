@@ -4,18 +4,20 @@ A fully local browser-based **core training application**, built with HTML, CSS,
 
 ## Repository edition
 
-This public repository contains the playable browser distribution with all 130 runtime images split into 20 local asset packs. The modular ES source and the 22 engine/campaign tests are available in `source/`. Alternate asset formats, the full original catalog, optional labs and the screenshot remain pending transfer. No license has been selected yet.
+This public repository contains the playable browser distribution with all 130 runtime images split into 20 local asset packs. The modular ES source and the 22 engine/campaign tests are available in `source/`. The [optional Go scaffold lab](labs/README.md) is available. The additional asset formats and original standalone are not included in this repository edition. No license has been selected.
 
 ## Live demo
 
-[Open Kubernetes Operator Academy on GitHub Pages](https://itumor.github.io/kubernetes-operator-academy/) — Pages configured; deployment not yet independently verified.
+[Open Kubernetes Operator Academy on GitHub Pages](https://itumor.github.io/kubernetes-operator-academy/)
+
+![Kubernetes Operator Academy, showing the control-loop lesson and simulator](docs/screenshots/academy-dashboard.png)
 
 ## Launch
 - **Easiest:** download and extract this repository, then open `index.html` in Chrome. All game resources are local.
 - Alternatively run `python3 -m http.server 8080` and open `http://localhost:8080`.
-- Run `cd source && npm test` for 22 deterministic Node.js tests. The original distribution passed all 22; the reconstructed modules have not yet been tested on GitHub.
+- Run `cd source && npm test` for 22 deterministic Node.js tests. All 22 passed locally on the public repository edition. A separate workflow runs the Node tests and builds the standalone artifact on GitHub Actions.
 - `python3 build.py` creates a standalone HTML file and extracts the runtime images from the packs.
-- The original standalone passed a Chromium content-loading smoke test. This repackaged repository edition has not yet undergone a browser interaction test. Safari and file-navigation persistence are unverified.
+- The deployed Pages build passed a Chrome smoke test: apply five desired replicas, reconcile until five are ready, and open the campaign map. Safari and local-file persistence remain unverified.
 
 ## Training flow
 Start with mission 1. Apply spec replicas=5. Click Next event to inspect the API/watch/cache/queue/reconciler stages, or Play for automatic progression. Delete a Pod and watch the native workload controller replace it. Pass the knowledge check below the simulator and Verify mission. Use the campaign map to move between all 12 missions. The simulator is shared with the coding and incident workflows; returning via the Academy tab preserves the current experiment, while choosing a roadmap mission resets it.
