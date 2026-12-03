@@ -1,6 +1,6 @@
 # Roadmap
 
-- Transfer original ES modules, test suite, complete asset catalog, optional labs and screenshots.
-- Validate local Chrome and Safari execution, including progress persistence.
-- Add GitHub Pages demo and automated CI.
+- Transfer the full original asset catalog, alternate image formats, optional Go labs, standalone file and screenshots.
+- Verify the Pages site, browser interactions and progress persistence.
+- Add continuous integration.
 - Expand multi-resource and multi-worker simulations, runnable Go labs, and final assessments.
